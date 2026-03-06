@@ -1,0 +1,27 @@
+{
+  "accuracy": 0.9975698663426489,
+  "precision": 0.979381443298969,
+  "recall": 1.0,
+  "f1": 0.9895833333333334,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      726,
+      2
+    ],
+    [
+      0,
+      95
+    ]
+  ],
+  "rows_total": 4112,
+  "churn_rate": 0.11527237354085604,
+  "features": [
+    "DEVICE_COUNT",
+    "TOTAL_SALES_30D",
+    "TOTAL_SALES_90D",
+    "TRANSACTIONS_30D",
+    "AVG_TRANSACTION_VALUE",
+    "DAYS_SINCE_LAST_SALE"
+  ]
+}

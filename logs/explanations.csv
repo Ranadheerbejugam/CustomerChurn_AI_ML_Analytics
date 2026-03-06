@@ -1,0 +1,43 @@
+timestamp_utc,request_id,model_version,parent_customer,churn_probability,churn_label,drivers_json,llm_json,latency_ms
+2026-03-05T16:43:48.246435,8f80662a-ef5e-4ea2-b831-3090ecd6851c,v1,C017505,0.030517923316803128,0,"[{""feature"": ""AVG_TRANSACTION_VALUE"", ""value"": 6.13039352, ""z_score"": 1.44653384233476, ""direction"": ""higher_than_usual""}, {""feature"": ""DAYS_SINCE_LAST_SALE"", ""value"": 1.0, ""z_score"": -0.05981608281643177, ""direction"": ""lower_than_usual""}, {""feature"": ""DEVICE_COUNT"", ""value"": 1.0, ""z_score"": -0.03915886257671585, ""direction"": ""lower_than_usual""}]","{
+  ""summary"": [
+    ""The customer's churn probability is low at approximately 3%, indicating a low risk of churn."",
+    ""The average transaction value is higher than usual with a z-score of 1.45, suggesting the customer is spending more per transaction than normal."",
+    ""Recent engagement is strong as indicated by days since last sale being just 1, slightly lower than usual."",
+    ""Device count is slightly lower than usual, possibly indicating less diversity in usage or fewer devices being actively used.""
+  ],
+  ""key_drivers"": [
+    {
+      ""feature"": ""AVG_TRANSACTION_VALUE"",
+      ""interpretation"": ""Higher than usual spending per transaction supports continued engagement and reduces churn risk.""
+    },
+    {
+      ""feature"": ""DAYS_SINCE_LAST_SALE"",
+      ""interpretation"": ""Very recent activity suggests ongoing interaction with the platform, which is positive for retention.""
+    },
+    {
+      ""feature"": ""DEVICE_COUNT"",
+      ""interpretation"": ""Slightly fewer devices than usual could be a minor risk factor, potentially limiting convenience or accessibility.""
+    }
+  ],
+  ""recommended_actions"": [
+    ""Maintain engagement efforts focused on sustaining and potentially increasing transaction volume given the high average transaction value",6661.241
+2026-03-05T18:57:24.636619,6d4ecf61-f659-4e8e-95be-f0da5362662f,mlflow:customer-churn-365@champion(v3),C017505,0.03231001121393851,0,"[{""feature"": ""AVG_TRANSACTION_VALUE"", ""value"": 6.13039352, ""z_score"": 1.4468578912084142, ""direction"": ""higher_than_usual""}, {""feature"": ""DAYS_SINCE_LAST_SALE"", ""value"": 1.0, ""z_score"": -0.05954358125622882, ""direction"": ""lower_than_usual""}, {""feature"": ""DEVICE_COUNT"", ""value"": 1.0, ""z_score"": -0.03916275987522319, ""direction"": ""lower_than_usual""}]","{
+  ""summary"": [
+    ""Customer C017505 has a very low churn probability of approximately 3.2%, indicating a stable relationship."",
+    ""The customer has made a high number of transactions recently (189 in the past 30 days) with a higher-than-usual average transaction value (~$6.13), suggesting strong engagement and spending."",
+    ""The recency of the last sale is very recent (1 day ago), which is slightly lower than usual, indicating consistent purchasing behavior."",
+    ""The device count is on the lower side (1 device), which may limit engagement through multiple devices but does not currently appear to impact churn risk.""
+  ],
+  ""key_drivers"": [
+    {
+      ""feature"": ""AVG_TRANSACTION_VALUE"",
+      ""explanation"": ""Higher than usual average transaction value (z-score ~1.45) indicates strong customer spending which reduces churn risk.""
+    },
+    {
+      ""feature"": ""DAYS_SINCE_LAST_SALE"",
+      ""explanation"": ""Lower than usual days since last sale (1 day) shows recent activity which suggests ongoing customer engagement.""
+    },
+    {
+      ""feature"": ""DEVICE_COUNT"",
+      ""explanation"": ""Having only 1 device is slightly",6188.543

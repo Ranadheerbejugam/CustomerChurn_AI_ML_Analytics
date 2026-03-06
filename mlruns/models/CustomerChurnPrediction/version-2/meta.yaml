@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1772656317567
+current_stage: Deleted_Internal
+description: ''
+last_updated_timestamp: 1772656367799
+name: CustomerChurnPrediction
+run_id: 155dddc455fa4ad9bbccc581093a6197
+run_link: ''
+source: models:/CustomerChurnPrediction/1
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Ranadheer.Bejugam/OneDrive%20-%20365%20Retail%20Markets/Documents/mlops-mini/mlruns/761533609259393779/155dddc455fa4ad9bbccc581093a6197/artifacts/model
+user_id: null
+version: 2

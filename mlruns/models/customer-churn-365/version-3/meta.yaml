@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1772736190930
+current_stage: None
+description: null
+last_updated_timestamp: 1772736190930
+name: customer-churn-365
+run_id: 0fa94b26be104ee98a7adf82f2d47d80
+run_link: null
+source: file:///C:/Users/Ranadheer.Bejugam/OneDrive%20-%20365%20Retail%20Markets/Documents/mlops-mini/mlruns/761533609259393779/0fa94b26be104ee98a7adf82f2d47d80/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Ranadheer.Bejugam/OneDrive%20-%20365%20Retail%20Markets/Documents/mlops-mini/mlruns/761533609259393779/0fa94b26be104ee98a7adf82f2d47d80/artifacts/model
+user_id: null
+version: 3

@@ -1,0 +1,8 @@
+snowflake-connector-python
+pandas
+scikit-learn
+mlflow
+fastapi
+uvicorn
+cryptography
+dotenv

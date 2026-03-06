@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Ranadheer.Bejugam/OneDrive%20-%20365%20Retail%20Markets/Documents/mlops-mini/mlruns/761533609259393779/de2b96a58e4f40f48626f25f594c3d45/artifacts
+end_time: 1772736032886
+entry_point_name: ''
+experiment_id: '761533609259393779'
+lifecycle_stage: active
+run_id: de2b96a58e4f40f48626f25f594c3d45
+run_name: retrain_20260305_134004
+run_uuid: de2b96a58e4f40f48626f25f594c3d45
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772736005930
+status: 3
+tags: []
+user_id: ranadheer.bejugam
